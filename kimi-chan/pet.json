@@ -61,7 +61,7 @@
     },
     "flute_playing": {
       "row": 8,
-      "frames": 4,
+      "frames": 2,
       "fps": 6,
       "loop": false
     }

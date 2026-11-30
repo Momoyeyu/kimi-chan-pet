@@ -6,7 +6,7 @@
 </picture>
 
 <p>
-  <a href="https://github.com/Momoyeyu/kimi-chan-pet/releases/tag/v1.1.1"><img alt="release" src="https://img.shields.io/badge/release-v1.1.1-9b8ac4?style=for-the-badge"></a>
+  <a href="https://github.com/Momoyeyu/kimi-chan-pet/releases/tag/v1.1.2"><img alt="release" src="https://img.shields.io/badge/release-v1.1.2-9b8ac4?style=for-the-badge"></a>
   <a href="LICENSE"><img alt="art license CC BY-NC 4.0" src="https://img.shields.io/badge/art-CC%20BY--NC%204.0-d58aae?style=for-the-badge"></a>
   <a href="LICENSE-CODE"><img alt="code license MIT" src="https://img.shields.io/badge/code-MIT-8296c9?style=for-the-badge"></a>
   <img alt="platform Kimi Work" src="https://img.shields.io/badge/for-Kimi%20Work-a895cf?style=for-the-badge">
@@ -17,7 +17,7 @@
 <p>
 她会待命、奔跑、读书、打瞌睡，也会在你需要的时候安静等候。<br>
 如果轻轻点她一下，还会掏出自己的长笛，为你演奏一小段。<br>
-<b>非官方同人桌宠 · 9 组动作 · 66 帧 · 可爱不商用 ଘ(੭*ˊᵕˋ)੭* ੈ✩‧₊˚</b>
+<b>非官方同人桌宠 · 9 组动作 · 64 帧 · 可爱不商用 ଘ(੭*ˊᵕˋ)੭* ੈ✩‧₊˚</b>
 </p>
 
 <table>
@@ -47,7 +47,7 @@
 | `failed` | 8 | 跌倒再爬起来的兼容动作 |
 | `idle_random_1` | 8 | 偶尔打瞌睡，再悄悄醒来 |
 | `idle_random_2` | 7 | 偶尔整理月亮发饰 |
-| `flute_playing` | 4 | **可选：左键点击角色，演奏后自动恢复当前状态** |
+| `flute_playing` | 2 | **可选：左键点击角色，演奏后自动恢复当前状态** |
 
 图集为透明 PNG，尺寸 **2048 × 2592**；每帧 **256 × 288**。安装目录只保留运行必需的 `pet.json` 与 `spritesheet.png`。
 
@@ -55,10 +55,10 @@
 
 ### 1. 下载安装包
 
-前往 [**Releases**](https://github.com/Momoyeyu/kimi-chan-pet/releases/tag/v1.1.1)，下载并解压：
+前往 [**Releases**](https://github.com/Momoyeyu/kimi-chan-pet/releases/tag/v1.1.2)，下载并解压：
 
 ```text
-kimi-chan-pet-v1.1.1.zip
+kimi-chan-pet-v1.1.2.zip
 ```
 
 也可以直接克隆仓库：
