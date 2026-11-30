@@ -45,7 +45,7 @@
       "row": 5,
       "frames": 8,
       "fps": 6,
-      "loop": true
+      "loop": false
     },
     "idle_random_1": {
       "row": 6,
@@ -61,7 +61,7 @@
     },
     "flute_playing": {
       "row": 8,
-      "frames": 2,
+      "frames": 5,
       "fps": 6,
       "loop": false
     }
